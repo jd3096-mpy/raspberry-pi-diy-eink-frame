@@ -6,6 +6,7 @@
 
 - 树莓派任意版本（项目在树莓派5测试使用，外壳以树莓派5为基准设计）
 - 7 寸 e6 800×480 墨水屏（这里使用的是微雪带模块的版本）
+- 电商平台买的成品相框[源头工厂小清新相框摆台带打印加相片挂墙6六7七8十寸相册A4批发-淘宝网](https://item.taobao.com/item.htm?id=846847796165&mi_id=0000KMtDXM6WRdaAzpmqnDl6KEd5lPnzk6VOhewG6Om1uDc&spm=tbpc.boughtlist.suborder_itemtitle.1.31332e8dthnuoH)
 - 若干3D打印结构件
 ![](shell\shell.png)
 
