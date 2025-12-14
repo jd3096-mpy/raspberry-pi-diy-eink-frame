@@ -21,7 +21,6 @@ sudo raspi-config
 
 - `Interface Options`
   - SPI → **Enable**
-  - SSH → Enable（如果还没开）
 
 完成后重启：
 
